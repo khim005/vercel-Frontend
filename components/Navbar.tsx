@@ -188,7 +188,6 @@ export default function Navbar() {
               <div className="hidden md:flex items-center space-x-3">
                 <LanguageSwitcher />
                 <div className="w-px h-6 bg-gray-300 dark:bg-gray-700"></div>
-                <DarkToggle />
               </div>
 
               {/* Mobile controls */}

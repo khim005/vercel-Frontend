@@ -8,10 +8,6 @@ export default async function About({
 
   return (
     <div className="max-w-4xl mx-auto py-12 px-4">
-      <div className="mb-8">
-        <div className="w-20 h-1 bg-blue-600 mb-6"></div>
-      </div>
-
       <div className="grid md:grid-cols-3 gap-8">
         {/* Left Column - Personal Info */}
         <div className="md:col-span-1">
@@ -51,8 +47,8 @@ export default async function About({
           <div className="mb-8">
             <p className="text-lg text-gray-700 mb-6 leading-relaxed">
               {isNP 
-                ? "म एक वेब डेभलपर हुँ जसलाई PHP र PHP-आधारित फ्रेमवर्कहरूको गहन ज्ञान छ।" 
-                : "I'm a Web Developer with sound knowledge of PHP and PHP-based frameworks."
+                ? "म एक वेब डेभलपर हुँ" 
+                : "I'm a Web Developer with a passion for creating dynamic and responsive websites. I have experience in PHP, Wordpress, and React, and I enjoy sharing my knowledge through training sessions."
               }
             </p>
             
@@ -77,12 +73,12 @@ export default async function About({
 
           <div className="bg-linear-to-r from-blue-50 to-indigo-50 p-6 rounded-lg">
             <h3 className="text-xl font-bold mb-4 text-gray-800">
-              {isNP ? "कौशलहरू" : "Skills"}
+              {isNP ? "सीपहरू" : "Skills"}
             </h3>
             <div className="flex flex-wrap gap-2">
               <span className="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm font-medium">PHP</span>
-              <span className="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm font-medium">Laravel</span>
-              <span className="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm font-medium">Web Development</span>
+              <span className="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm font-medium">Wordpress</span>
+              <span className="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm font-medium">React</span>
               <span className="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-medium">Training</span>
             </div>
           </div>
